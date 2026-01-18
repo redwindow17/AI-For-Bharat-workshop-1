@@ -1,0 +1,1 @@
+# Bedrock Content Summarizer Package

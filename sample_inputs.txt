@@ -1,0 +1,102 @@
+# Sample Inputs for Testing Bedrock Content Summarizer
+
+## Sample 1: News Article
+
+Tech Giant Announces Revolutionary AI Assistant
+
+SAN FRANCISCO - In a groundbreaking announcement today, a leading technology company unveiled its latest artificial intelligence assistant that promises to transform how people interact with technology. The new AI system, powered by advanced machine learning algorithms, can understand context, maintain conversations, and perform complex tasks across multiple applications.
+
+The company's CEO stated that this represents a "quantum leap" in AI capabilities, with the system demonstrating unprecedented accuracy in understanding user intent and providing relevant responses. Early beta testers have reported significant improvements in productivity, with some claiming the assistant has become indispensable to their daily workflow.
+
+Industry analysts predict this could reshape the competitive landscape, forcing other tech companies to accelerate their own AI development efforts. The assistant will be available to consumers starting next month, with enterprise versions rolling out in the following quarter.
+
+---
+
+## Sample 2: Technical Documentation
+
+REST API Authentication Guide
+
+This API uses OAuth 2.0 for secure authentication. To begin, developers must register their application in the developer portal to obtain client credentials (client_id and client_secret). These credentials are used to request an access token from the /oauth/token endpoint.
+
+Access tokens are valid for 3600 seconds (1 hour) and must be included in the Authorization header of all API requests using the Bearer scheme. When a token expires, applications should request a new token using the refresh token provided during the initial authentication.
+
+Rate limiting is enforced at 100 requests per minute for standard tier accounts and 1000 requests per minute for premium tier accounts. Exceeding these limits will result in HTTP 429 responses. Applications should implement exponential backoff when encountering rate limits.
+
+All API endpoints use HTTPS encryption, and sensitive data is never transmitted in URL parameters. For additional security, we recommend implementing request signing for high-value transactions.
+
+---
+
+## Sample 3: Blog Post
+
+The Future of Remote Work: Lessons from the Pandemic
+
+The COVID-19 pandemic forced millions of workers to adapt to remote work almost overnight. Now, three years later, we can reflect on what we've learned and how it's shaping the future of work.
+
+First, productivity hasn't suffered as many predicted. Studies show that remote workers are often more productive than their office-based counterparts, primarily due to reduced commute times and fewer workplace distractions. However, this comes with the caveat that proper home office setups and clear boundaries are essential.
+
+Second, company culture requires intentional effort in remote settings. Spontaneous water cooler conversations don't happen on Zoom, so organizations must create structured opportunities for social interaction and team building. Successful remote-first companies invest heavily in virtual events, online collaboration tools, and occasional in-person gatherings.
+
+Third, the hybrid model is emerging as the preferred approach for many organizations. Employees value the flexibility to work from home while maintaining the option for in-person collaboration when needed. This balanced approach seems to offer the best of both worlds.
+
+Looking ahead, remote work is here to stay, but it will continue to evolve as we learn what works best for different industries, roles, and individuals.
+
+---
+
+## Sample 4: Research Abstract
+
+Machine Learning Approaches to Climate Change Prediction
+
+Abstract: This study examines the application of deep learning neural networks to improve long-term climate change predictions. We developed a novel ensemble model combining convolutional neural networks (CNNs) and long short-term memory (LSTM) networks to analyze historical climate data spanning 150 years.
+
+Our model achieved a 23% improvement in prediction accuracy compared to traditional statistical methods, particularly in forecasting extreme weather events. The CNN component excels at identifying spatial patterns in temperature and precipitation data, while the LSTM component captures temporal dependencies and seasonal variations.
+
+We trained the model on data from 500 weather stations globally, incorporating variables including temperature, humidity, atmospheric pressure, and ocean currents. Cross-validation across different geographic regions demonstrated robust performance, with particularly strong results in tropical and temperate zones.
+
+The findings suggest that machine learning approaches can significantly enhance our ability to predict climate patterns, potentially improving disaster preparedness and resource allocation. However, the model's performance in polar regions requires further refinement, indicating areas for future research.
+
+---
+
+## Sample 5: Meeting Notes
+
+Product Development Team - Sprint Planning Meeting
+Date: January 15, 2024
+
+Attendees: Sarah (PM), Mike (Engineering Lead), Jennifer (Design), Tom (QA)
+
+Key Discussion Points:
+
+The team reviewed the previous sprint's deliverables and identified three major features for the upcoming sprint. The user authentication system is now complete and passed all security audits. The team agreed to prioritize the dashboard redesign based on user feedback indicating confusion with the current layout.
+
+Mike raised concerns about technical debt in the payment processing module, suggesting we allocate time for refactoring. The team agreed to dedicate 20% of sprint capacity to addressing technical debt. Jennifer presented new mockups for the mobile interface, which received positive feedback with minor revision requests.
+
+Tom reported that automated test coverage has reached 85%, exceeding our target. However, he identified gaps in integration testing that need attention. The team decided to add integration test development as a sprint goal.
+
+Action Items:
+- Sarah to finalize requirements for dashboard redesign by EOW
+- Mike to create technical debt backlog and prioritize items
+- Jennifer to revise mobile mockups based on feedback
+- Tom to develop integration test plan for payment module
+
+Next meeting scheduled for January 22, 2024.
+
+---
+
+## Sample 6: Short Note (Edge Case)
+
+Quick reminder: Team lunch tomorrow at noon. Please RSVP by end of day. Location is the Italian restaurant on Main Street. Budget approved for up to $25 per person.
+
+---
+
+## Sample 7: Technical Content with Code References
+
+Understanding Database Indexing
+
+Database indexes are data structures that improve the speed of data retrieval operations. Think of them like a book's index - instead of reading every page to find a topic, you can jump directly to the relevant pages.
+
+When you create an index on a column, the database builds a separate structure (typically a B-tree) that stores sorted values from that column along with pointers to the actual data rows. This allows the database to use binary search instead of scanning every row.
+
+However, indexes come with tradeoffs. They speed up SELECT queries but slow down INSERT, UPDATE, and DELETE operations because the index must be updated alongside the data. They also consume additional disk space. A table with many indexes might have slower write performance but faster read performance.
+
+Best practices include indexing columns used in WHERE clauses, JOIN conditions, and ORDER BY statements. Avoid over-indexing, as too many indexes can hurt overall performance. Use composite indexes for queries that filter on multiple columns. Monitor query performance and adjust indexes based on actual usage patterns.
+
+Modern databases also support specialized index types like full-text indexes for text search, spatial indexes for geographic data, and hash indexes for exact-match lookups.
